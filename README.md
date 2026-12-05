@@ -820,5 +820,5 @@ DEBUG Ranger | 9992        | 12288
     - Snowderdash
     - Patina High Volt
     - Clear Starcast
-    - Iridescent Lighning Rod
+    - Iridescent Lightning Rod
     - Sparkle/Glitter Hot Head
