@@ -25,6 +25,7 @@ Skylanders, Spyro, Activision, and other intellectual properties are owned by Ac
 #### [Imaginators Test Characters](#imaginators-test-characters-1)
 #### [SuperChargers Template Vehicles](#superchargers-template-vehicles-1)
 #### [Trap Team DEBUG Characters](#trap-team-debug-characters-1)
+#### [Credits](#credits-1)
 ## Info
 ### Spyro's Adventure
 Skylander                         | CharacterID | VariantID
@@ -819,3 +820,5 @@ DEBUG Ranger | 9992        | 12288
     - Snowderdash
     - Patina High Volt
     - Clear Starcast
+    - Iridescent Lighning Rod
+    - Sparkle/Glitter Hot Head
