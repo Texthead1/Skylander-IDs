@@ -415,7 +415,7 @@ Barbella (Pink)                             | 606         | 20513
 Air Strike                                  | 607         | 20480
 Egg Bomber Air Strike                       | 607         | 21517
 Ember                                       | 608         | 20480
-Dec-Ember (???)                             | 608         | 20484
+Dec-Ember                                   | 608         | 20484
 Ambush                                      | 609         | 20480
 Dr. Krankcase                               | 610         | 20480
 Hood Sickle                                 | 611         | 20480
@@ -822,3 +822,4 @@ DEBUG Ranger | 9992        | 12288
     - Clear Starcast
     - Iridescent Lightning Rod
     - Sparkle/Glitter Hot Head
+    - Dec-Ember
